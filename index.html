@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Richard Li</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<!-- Custom cursors: small images in this folder.
+     cursor.png is the normal cursor; link-cursor.png shows over links.
+     The two numbers are the click point, in pixels from the image's top-left corner. -->
+<style>
+body { cursor: url('cursor.png') 48 11, auto; }
+a { cursor: url('link-cursor.png') 11 13, pointer; }
+
+/* Dirt background, repeated behind everything, darkened so the text stands out.
+   Change 0.45 to make it darker (higher) or lighter (lower). */
+body { background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), #7a5a3c url('dirt.png') repeat; }
+
+/* Palatino everywhere (each name is a fallback for a different operating system). */
+body { font-family: Palatino, "Palatino Linotype", "Book Antiqua", "URW Palladio L", serif; }
+
+/* Keep lines a readable length; the dirt still fills the whole window. */
+body { max-width: 750px; margin: 0; padding: 1em; }
+
+/* Light text with a dark shadow so it's readable on the dirt. */
+body { color: #fff; text-shadow: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000; }
+a { color: #9fd3ff; }
+a:visited { color: #e0b0ff; }
+</style>
+</head>
+<body>
+
+<h1>Richard Li</h1>
+
+<!-- A random photo from the me/ folder is shown each time the page loads.
+     To add a photo: put it in me/ and add its file name to the list below. -->
+<p><img id="me" alt="Photo of Richard Li" width="200"></p>
+<script>
+var photos = ['me1.jpg', 'me2.jpg', 'me3.jpg', 'me4.jpg', 'me5.jpg', 'me6.jpg', 'me7.jpg'];
+document.getElementById('me').src = 'me/' + photos[Math.floor(Math.random() * photos.length)];
+</script>
+
+<p>
+PhD Student <br>
+Boston, MA
+</p>
+
+<p>
+Email: li [dot] r21 [at] northeastern [dot] edu<br>
+Office: Nightingale 541
+</p>
+
+<p>
+I am a first-year PhD student in the <a href="https://cos.northeastern.edu/mathematics/">Department of Mathematics</a> at Northeastern University. I received a BA in mathematics from Cornell University, where I graduated summa cum laude in spring 2026.
+I'm interested in algebraic combinatorics and representation theory.
+</p>
+
+<p>
+In my free time I love listening to music (<a href="topster.jpg" target="_blank">here</a> are some albums I like), watching movies (<a href="https://boxd.it/amgk7" target="_blank">here</a> is my letterboxd), lifting weights, and cooking.
+</p>
+
+<p>
+<a href="cv.pdf" target="_blank">CV</a>
+</p>
+
+<hr>
+
+<h2>Papers and Preprints</h2>
+<ol>
+<li><i>On the p-Parts of Character Degrees and Regular Orbits of Primitive Permutation Groups</i>, with Cecilia Sun, Andrew Butler, David Martinez and Yong Yang. Submitted. (Results from the Texas State University REU, Summer 2024.)</li>
+<!--<a href="https://arxiv.org/abs/XXXX.XXXXX">arXiv:XXXX.XXXXX</a></li>-->
+<!-- Copy the <li> ... </li> line above for each new paper. -->
+</ol>
+
+
+<h2>Talks</h2>
+<ul>
+<li><i>On the p-Parts of Character Degrees and Regular Orbits of Primitive Permutation Groups</i>, JMM, Seattle, January 2025. (Poster Presentation.)</li>
+<li><i>Young Tableaux and Representations of the Symmetric Group</i>, Directed Reading Program, Cornell University, December 2024. (Expository.)</li>
+</ul>
+
+
+<h2>Teaching</h2>
+<ul>
+<li>Fall 2026: TA for MATH 1215 - Mathematical Thinking</li>
+</ul>
+
+<!--
+<h2>Other</h2>
+<ul>
+<li>I co-organize the <a href="#">[Graduate Student Seminar]</a>.</li>
+<li>[REU, summer schools, notes, anything else you want here.]</li>
+</ul>-->
+
+<hr>
+<p><small>Last updated: November 2026.</small></p>
+
+</body>
+</html>
